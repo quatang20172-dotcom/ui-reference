@@ -1,0 +1,18 @@
+{
+  "id": "avada-print-shop",
+  "name": "Avada Print Shop",
+  "source_url": "https://classic.avada.com/print-shop/",
+  "captured": "2026-12-31",
+  "category": "ecommerce",
+  "subtypes": ["print-on-demand", "marketplace-style storefront", "fashion & merch"],
+  "vibe": ["bright", "retail-dense", "flat", "promo-heavy", "friendly"],
+  "use_when": [
+    "Customer wants an online shop with many products, promos and coupons",
+    "Print-on-demand, merch, gifts, custom apparel, SME retail",
+    "Needs Amazon/Temu-like conversion patterns but cleaner"
+  ],
+  "avoid_when": ["luxury/premium brand", "SaaS landing", "editorial or portfolio sites"],
+  "stack_hint": "React + Tailwind v4 + shadcn/ui",
+  "files": ["DESIGN.md", "sections.md", "tokens.css", "screenshots/desktop-fold.png"],
+  "confidence": {"colors": "sampled from screenshot pixels", "fonts": "inferred visually", "spacing": "estimated from 1440px render"}
+}

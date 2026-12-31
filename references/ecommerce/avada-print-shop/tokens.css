@@ -1,0 +1,23 @@
+/* Avada Print Shop — Tailwind v4 tokens (colors sampled; fonts inferred) */
+@theme {
+  --color-bg: #FFFFFF;
+  --color-surface: #F6F6F6;
+  --color-ink: #0F0F0F;
+  --color-heading: #161616;
+  --color-muted: #6E6E6E;
+  --color-faint: #A8A8A8;
+  --color-line: #EAEAEA;
+  --color-hero: #3A64DC;
+  --color-hero-ink: #1A295A;
+  --color-sale: #D9481F;
+  --color-promo: #EF5F1C;
+  --color-add: #F8DC19;
+  --color-badge: #B4E2B7;
+  --color-badge-ink: #1F7A2E;
+  --font-sans: "Google Sans", "Manrope", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --text-hero: 3.5rem; --text-hero--line-height: 1.05;
+  --text-section: 1.875rem; --text-section--line-height: 1.2;
+  --radius-card: 2px;
+  --radius-panel: 14px;
+  --container-shop: 1400px;
+}

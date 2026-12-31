@@ -1,0 +1,898 @@
+[
+ {
+  "layer": "2-foundations/skills",
+  "name": "UI UX Pro Max",
+  "purpose_vi": "Bảng màu, cặp chữ theo ngành",
+  "stars": "171K",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+ },
+ {
+  "layer": "2-foundations/skills",
+  "name": "Taste Skill",
+  "purpose_vi": "Gu bố cục, chọn ảnh",
+  "stars": "133K",
+  "url": "https://github.com/Leonxlnx/taste-skill"
+ },
+ {
+  "layer": "2-foundations/skills",
+  "name": "Impeccable",
+  "purpose_vi": "Soi và sửa trang đang có",
+  "stars": "131K",
+  "url": "https://github.com/pbakaus/impeccable"
+ },
+ {
+  "layer": "2-foundations/skills",
+  "name": "Hallmark",
+  "purpose_vi": "Chống AI slop",
+  "stars": "73K",
+  "url": "https://github.com/Nutlope/hallmark"
+ },
+ {
+  "layer": "2-foundations/skills",
+  "name": "Emil Kowalski Skills",
+  "purpose_vi": "Giao diện và chuyển động",
+  "stars": "68K",
+  "url": "https://github.com/emilkowalski/skills"
+ },
+ {
+  "layer": "2-foundations/skills",
+  "name": "Jakub's Skills",
+  "purpose_vi": "Chữ, khoảng cách, bóng đổ",
+  "stars": "15K",
+  "url": "https://github.com/jakubkrehel/skills"
+ },
+ {
+  "layer": "2-foundations/skills",
+  "name": "Stitch Skills",
+  "purpose_vi": "Skill thiết kế của Google",
+  "stars": "19K",
+  "url": "https://github.com/google-labs-code/stitch-skills"
+ },
+ {
+  "layer": "2-foundations/skills",
+  "name": "Penpot",
+  "purpose_vi": "Vẽ mẫu, mã nguồn mở",
+  "stars": "64K",
+  "url": "https://github.com/penpot/penpot"
+ },
+ {
+  "layer": "2-foundations/skills",
+  "name": "AI Website Cloner",
+  "purpose_vi": "Dựng lại trang từ link",
+  "stars": "42K",
+  "url": "https://github.com/JCodesMore/ai-website-cloner-template"
+ },
+ {
+  "layer": "2-foundations/skills",
+  "name": "Frontend Slides",
+  "purpose_vi": "Làm slide bằng HTML",
+  "stars": "35K",
+  "url": "https://github.com/zarazhangrui/frontend-slides"
+ },
+ {
+  "layer": "2-foundations/skills",
+  "name": "Diagram Design",
+  "purpose_vi": "Vẽ sơ đồ",
+  "stars": "84K",
+  "url": "https://github.com/cathrynlavery/diagram-design"
+ },
+ {
+  "layer": "2-foundations/skills",
+  "name": "Archify",
+  "purpose_vi": "Sơ đồ bấm được",
+  "stars": "114K",
+  "url": "https://github.com/tt-a1i/archify"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "Phosphor",
+  "purpose_vi": "Nhiều nét: mảnh, đậm, hai tông",
+  "stars": "1,8K",
+  "url": "https://github.com/phosphor-icons/react"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "Lucide",
+  "purpose_vi": "Nét mảnh, gọn, bộ phổ biến",
+  "stars": "27K",
+  "url": "https://github.com/lucide-icons/lucide"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "Tabler Icons",
+  "purpose_vi": "Hơn 7.000 icon miễn phí",
+  "stars": "23K",
+  "url": "https://github.com/tabler/tabler-icons"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "Heroicons",
+  "purpose_vi": "Của nhóm Tailwind, nét vừa",
+  "stars": "24K",
+  "url": "https://github.com/tailwindlabs/heroicons"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "Material Symbols",
+  "purpose_vi": "Của Google, đủ cỡ và độ đậm",
+  "stars": "55K",
+  "url": "https://github.com/google/material-design-icons"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "Radix Icons",
+  "purpose_vi": "Icon nhỏ 15 px, sắc nét",
+  "stars": "2,7K",
+  "url": "https://github.com/radix-ui/icons"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "Iconify",
+  "purpose_vi": "Một cú pháp dùng mọi bộ icon",
+  "stars": "6,5K",
+  "url": "https://github.com/iconify/iconify"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "Ionicons",
+  "purpose_vi": "Có nét tròn và nét góc",
+  "stars": "18K",
+  "url": "https://github.com/ionic-team/ionicons"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "Remix Icon",
+  "purpose_vi": "Trung tính, hai kiểu nét và đặc",
+  "stars": "8,5K",
+  "url": "https://github.com/Remix-Design/RemixIcon"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "Iconoir",
+  "purpose_vi": "Hơn 1.300 icon nét mảnh",
+  "stars": "4,8K",
+  "url": "https://github.com/iconoir-icons/iconoir"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "Bootstrap Icons",
+  "purpose_vi": "Bộ icon chính thức của Bootstrap",
+  "stars": "8,2K",
+  "url": "https://github.com/twbs/icons"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "Simple Icons",
+  "purpose_vi": "Logo thương hiệu, một màu",
+  "stars": "26K",
+  "url": "https://github.com/simple-icons/simple-icons"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "SVGL",
+  "purpose_vi": "Logo công ty dạng SVG",
+  "stars": "6,5K",
+  "url": "https://github.com/pheralb/svgl"
+ },
+ {
+  "layer": "2-foundations/iconography",
+  "name": "Lobe Icons",
+  "purpose_vi": "Logo các AI và mô hình",
+  "stars": "2,8K",
+  "url": "https://github.com/lobehub/lobe-icons"
+ },
+ {
+  "layer": "2-foundations/color",
+  "name": "chroma.js",
+  "purpose_vi": "Trộn, chỉnh, tạo dải màu",
+  "stars": "11K",
+  "url": "https://github.com/gka/chroma.js"
+ },
+ {
+  "layer": "2-foundations/color",
+  "name": "Culori",
+  "purpose_vi": "Làm việc với màu OKLCH",
+  "stars": "1,3K",
+  "url": "https://github.com/danburzo/culori"
+ },
+ {
+  "layer": "2-foundations/color",
+  "name": "Color.js",
+  "purpose_vi": "Đổi hệ màu, do biên tập viên CSS viết",
+  "stars": "2,3K",
+  "url": "https://github.com/color-js/color.js"
+ },
+ {
+  "layer": "2-foundations/color",
+  "name": "TinyColor",
+  "purpose_vi": "Nhỏ gọn, đổi và chỉnh màu",
+  "stars": "5,2K",
+  "url": "https://github.com/bgrins/TinyColor"
+ },
+ {
+  "layer": "2-foundations/color",
+  "name": "Radix Colors",
+  "purpose_vi": "Thang màu dễ đọc, có chế độ tối",
+  "stars": "1,8K",
+  "url": "https://github.com/radix-ui/colors"
+ },
+ {
+  "layer": "2-foundations/color",
+  "name": "APCA",
+  "purpose_vi": "Cách đo tương phản mới",
+  "stars": "0,6K",
+  "url": "https://github.com/Myndex/SAPC-APCA"
+ },
+ {
+  "layer": "2-foundations/color",
+  "name": "d3 Chromatic",
+  "purpose_vi": "Dải màu cho biểu đồ",
+  "stars": "0,8K",
+  "url": "https://github.com/d3/d3-scale-chromatic"
+ },
+ {
+  "layer": "2-foundations/color",
+  "name": "Color Names",
+  "purpose_vi": "Hơn 30.000 tên màu",
+  "stars": "3,1K",
+  "url": "https://github.com/meodai/color-names"
+ },
+ {
+  "layer": "4-components",
+  "name": "shadcn/ui",
+  "purpose_vi": "Chép code về rồi sửa",
+  "stars": "132K",
+  "url": "https://github.com/shadcn-ui/ui"
+ },
+ {
+  "layer": "4-components",
+  "name": "Radix UI",
+  "purpose_vi": "Khung modal, menu chưa có style",
+  "stars": "20K",
+  "url": "https://github.com/radix-ui/primitives"
+ },
+ {
+  "layer": "4-components",
+  "name": "Tailwind CSS",
+  "purpose_vi": "Viết style bằng tên lớp",
+  "stars": "99K",
+  "url": "https://github.com/tailwindlabs/tailwindcss"
+ },
+ {
+  "layer": "4-components",
+  "name": "Lucide",
+  "purpose_vi": "Bộ icon nét mảnh",
+  "stars": "27K",
+  "url": "https://github.com/lucide-icons/lucide"
+ },
+ {
+  "layer": "4-components",
+  "name": "Magic UI",
+  "purpose_vi": "Khối có sẵn hiệu ứng",
+  "stars": "25K",
+  "url": "https://github.com/magicuidesign/magicui"
+ },
+ {
+  "layer": "4-components",
+  "name": "Floating UI",
+  "purpose_vi": "Menu nổi không tràn màn",
+  "stars": "33K",
+  "url": "https://github.com/floating-ui/floating-ui"
+ },
+ {
+  "layer": "4-components",
+  "name": "Sonner",
+  "purpose_vi": "Thông báo nhỏ",
+  "stars": "14K",
+  "url": "https://github.com/emilkowalski/sonner"
+ },
+ {
+  "layer": "4-components",
+  "name": "dnd kit",
+  "purpose_vi": "Kéo thả",
+  "stars": "18K",
+  "url": "https://github.com/clauderic/dnd-kit"
+ },
+ {
+  "layer": "4-components",
+  "name": "Recharts",
+  "purpose_vi": "Biểu đồ",
+  "stars": "28K",
+  "url": "https://github.com/recharts/recharts"
+ },
+ {
+  "layer": "4-components",
+  "name": "Storybook",
+  "purpose_vi": "Xem từng component, từng trạng thái",
+  "stars": "92K",
+  "url": "https://github.com/storybookjs/storybook"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "D3",
+  "purpose_vi": "Tự vẽ mọi kiểu biểu đồ",
+  "stars": "114K",
+  "url": "https://github.com/d3/d3"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "ECharts",
+  "purpose_vi": "Nhiều kiểu có sẵn, dữ liệu lớn",
+  "stars": "68K",
+  "url": "https://github.com/apache/echarts"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "Chart.js",
+  "purpose_vi": "Dễ bắt đầu nhất",
+  "stars": "68K",
+  "url": "https://github.com/chartjs/Chart.js"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "Recharts",
+  "purpose_vi": "Biểu đồ cho React, dựng trên D3",
+  "stars": "28K",
+  "url": "https://github.com/recharts/recharts"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "Plotly.js",
+  "purpose_vi": "Biểu đồ khoa học, 3D, đủ loại",
+  "stars": "18K",
+  "url": "https://github.com/plotly/plotly.js"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "ApexCharts",
+  "purpose_vi": "Đẹp sẵn, hiệu ứng mượt",
+  "stars": "15K",
+  "url": "https://github.com/apexcharts/apexcharts.js"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "Victory",
+  "purpose_vi": "Mảnh ghép biểu đồ cho React",
+  "stars": "11K",
+  "url": "https://github.com/FormidableLabs/victory"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "AntV G2",
+  "purpose_vi": "Vẽ theo ngữ pháp đồ họa",
+  "stars": "13K",
+  "url": "https://github.com/antvis/G2"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "visx",
+  "purpose_vi": "Mảnh ghép D3 cho React",
+  "stars": "21K",
+  "url": "https://github.com/airbnb/visx"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "nivo",
+  "purpose_vi": "Biểu đồ đẹp sẵn cho React",
+  "stars": "14K",
+  "url": "https://github.com/plouc/nivo"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "Vega-Lite",
+  "purpose_vi": "Mô tả biểu đồ bằng JSON",
+  "stars": "5,6K",
+  "url": "https://github.com/vega/vega-lite"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "Observable Plot",
+  "purpose_vi": "Vẽ nhanh bằng ít code",
+  "stars": "5,5K",
+  "url": "https://github.com/observablehq/plot"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "uPlot",
+  "purpose_vi": "Đường giá dài, rất nhẹ",
+  "stars": "11K",
+  "url": "https://github.com/leeoniya/uPlot"
+ },
+ {
+  "layer": "4-components/charts",
+  "name": "Tremor",
+  "purpose_vi": "Khối dashboard chép dán",
+  "stars": "3,8K",
+  "url": "https://github.com/tremorlabs/tremor"
+ },
+ {
+  "layer": "4-components/maps-diagrams",
+  "name": "Lightweight Charts",
+  "purpose_vi": "Nến và giá, của TradingView",
+  "stars": "19K",
+  "url": "https://github.com/tradingview/lightweight-charts"
+ },
+ {
+  "layer": "4-components/maps-diagrams",
+  "name": "KLineChart",
+  "purpose_vi": "Biểu đồ nến, chạy tốt trên điện thoại",
+  "stars": "4,5K",
+  "url": "https://github.com/klinecharts/KLineChart"
+ },
+ {
+  "layer": "4-components/maps-diagrams",
+  "name": "deck.gl",
+  "purpose_vi": "Bản đồ dữ liệu lớn bằng WebGL",
+  "stars": "15K",
+  "url": "https://github.com/visgl/deck.gl"
+ },
+ {
+  "layer": "4-components/maps-diagrams",
+  "name": "MapLibre GL",
+  "purpose_vi": "Bản đồ vector mã nguồn mở",
+  "stars": "12K",
+  "url": "https://github.com/maplibre/maplibre-gl-js"
+ },
+ {
+  "layer": "4-components/maps-diagrams",
+  "name": "Leaflet",
+  "purpose_vi": "Bản đồ nhẹ, dễ nhất",
+  "stars": "46K",
+  "url": "https://github.com/Leaflet/Leaflet"
+ },
+ {
+  "layer": "4-components/maps-diagrams",
+  "name": "Kepler.gl",
+  "purpose_vi": "Phân tích dữ liệu theo vị trí",
+  "stars": "12K",
+  "url": "https://github.com/keplergl/kepler.gl"
+ },
+ {
+  "layer": "4-components/maps-diagrams",
+  "name": "Mermaid",
+  "purpose_vi": "Vẽ sơ đồ bằng chữ",
+  "stars": "92K",
+  "url": "https://github.com/mermaid-js/mermaid"
+ },
+ {
+  "layer": "4-components/maps-diagrams",
+  "name": "React Flow",
+  "purpose_vi": "Sơ đồ nút nối kéo thả",
+  "stars": "39K",
+  "url": "https://github.com/xyflow/xyflow"
+ },
+ {
+  "layer": "4-components/maps-diagrams",
+  "name": "Cytoscape.js",
+  "purpose_vi": "Vẽ mạng lưới quan hệ",
+  "stars": "11K",
+  "url": "https://github.com/cytoscape/cytoscape.js"
+ },
+ {
+  "layer": "4-components/maps-diagrams",
+  "name": "AntV X6",
+  "purpose_vi": "Vẽ sơ đồ bằng SVG và HTML",
+  "stars": "6,8K",
+  "url": "https://github.com/antvis/X6"
+ },
+ {
+  "layer": "4-components/data-admin",
+  "name": "Superset",
+  "purpose_vi": "Dashboard dữ liệu tự dựng",
+  "stars": "76K",
+  "url": "https://github.com/apache/superset"
+ },
+ {
+  "layer": "4-components/data-admin",
+  "name": "Metabase",
+  "purpose_vi": "Hỏi dữ liệu, ra biểu đồ",
+  "stars": "51K",
+  "url": "https://github.com/metabase/metabase"
+ },
+ {
+  "layer": "4-components/data-admin",
+  "name": "Grafana",
+  "purpose_vi": "Dashboard theo dõi số liệu",
+  "stars": "79K",
+  "url": "https://github.com/grafana/grafana"
+ },
+ {
+  "layer": "4-components/data-admin",
+  "name": "TanStack Table",
+  "purpose_vi": "Bảng dữ liệu không kèm giao diện",
+  "stars": "29K",
+  "url": "https://github.com/TanStack/table"
+ },
+ {
+  "layer": "4-components/data-admin",
+  "name": "AG Grid",
+  "purpose_vi": "Bảng dữ liệu cho doanh nghiệp",
+  "stars": "16K",
+  "url": "https://github.com/ag-grid/ag-grid"
+ },
+ {
+  "layer": "4-components/data-admin",
+  "name": "Handsontable",
+  "purpose_vi": "Bảng như Excel",
+  "stars": "22K",
+  "url": "https://github.com/handsontable/handsontable"
+ },
+ {
+  "layer": "4-components/data-admin",
+  "name": "Glide Data Grid",
+  "purpose_vi": "Bảng hàng triệu dòng vẫn mượt",
+  "stars": "5,5K",
+  "url": "https://github.com/glideapps/glide-data-grid"
+ },
+ {
+  "layer": "4-components/data-admin",
+  "name": "Refine",
+  "purpose_vi": "Dựng trang quản trị nhanh",
+  "stars": "36K",
+  "url": "https://github.com/refinedev/refine"
+ },
+ {
+  "layer": "4-components/data-admin",
+  "name": "react-admin",
+  "purpose_vi": "Khung trang quản trị",
+  "stars": "27K",
+  "url": "https://github.com/marmelab/react-admin"
+ },
+ {
+  "layer": "4-components/data-admin",
+  "name": "TanStack Virtual",
+  "purpose_vi": "Danh sách dài không giật",
+  "stars": "7,3K",
+  "url": "https://github.com/TanStack/virtual"
+ },
+ {
+  "layer": "5-sections+6-pages",
+  "name": "daisyUI",
+  "purpose_vi": "Component Tailwind, nhiều giao diện",
+  "stars": "43K",
+  "url": "https://github.com/saadeghi/daisyui"
+ },
+ {
+  "layer": "5-sections+6-pages",
+  "name": "Awesome shadcn/ui",
+  "purpose_vi": "Danh sách khối và mẫu cho shadcn",
+  "stars": "21K",
+  "url": "https://github.com/birobirobiro/awesome-shadcn-ui"
+ },
+ {
+  "layer": "5-sections+6-pages",
+  "name": "HyperUI",
+  "purpose_vi": "Khối trang chép dán, Tailwind",
+  "stars": "12K",
+  "url": "https://github.com/markmead/hyperui"
+ },
+ {
+  "layer": "5-sections+6-pages",
+  "name": "Flowbite",
+  "purpose_vi": "Component và khối trang mẫu",
+  "stars": "9,4K",
+  "url": "https://github.com/themesberg/flowbite"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "React Bits",
+  "purpose_vi": "Nền động, chép về dùng",
+  "stars": "55K",
+  "url": "https://github.com/DavidHDev/react-bits"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "three.js",
+  "purpose_vi": "Dựng cảnh 3D trên web",
+  "stars": "123K",
+  "url": "https://github.com/mrdoob/three.js"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "tsParticles",
+  "purpose_vi": "Hạt chuyển động làm nền",
+  "stars": "9,2K",
+  "url": "https://github.com/tsparticles/tsparticles"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "Book of Shaders",
+  "purpose_vi": "Học viết shader từng bước",
+  "stars": "7,1K",
+  "url": "https://github.com/patriciogonzalezvivo/thebookofshaders"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "Paper Shaders",
+  "purpose_vi": "Nền shader, gradient, hạt nhiễu",
+  "stars": "4,3K",
+  "url": "https://github.com/paper-design/shaders"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "ShaderGradient",
+  "purpose_vi": "Gradient chuyển động mượt",
+  "stars": "3,4K",
+  "url": "https://github.com/ruucm/shadergradient"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "postprocessing",
+  "purpose_vi": "Hạt nhiễu, nhòe, chấm bán sắc",
+  "stars": "3,2K",
+  "url": "https://github.com/pmndrs/postprocessing"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "ASCII Playground",
+  "purpose_vi": "Chơi với nền chữ ASCII",
+  "stars": "0,6K",
+  "url": "https://github.com/ertdfgcvb/play.core"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "GeoPattern",
+  "purpose_vi": "Sinh hoa văn SVG theo tên",
+  "stars": "1,8K",
+  "url": "https://github.com/btmills/geopattern"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "Background Snippets",
+  "purpose_vi": "Nền CSS chép dán",
+  "stars": "2,0K",
+  "url": "https://github.com/ibelick/background-snippets"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "Textures.js",
+  "purpose_vi": "Hoa văn SVG cho biểu đồ",
+  "stars": "6,1K",
+  "url": "https://github.com/riccardoscalco/textures"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "grained.js",
+  "purpose_vi": "Hạt nhiễu chuyển động",
+  "stars": "0,3K",
+  "url": "https://github.com/sarathsaleem/grained"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "ASCII Image Converter",
+  "purpose_vi": "Biến ảnh thành chữ ASCII",
+  "stars": "3,6K",
+  "url": "https://github.com/TheZoraiz/ascii-image-converter"
+ },
+ {
+  "layer": "7-visual/texture-bg",
+  "name": "Diagon",
+  "purpose_vi": "Sơ đồ và bảng bằng ký tự",
+  "stars": "2,2K",
+  "url": "https://github.com/ArthurSonzogni/Diagon"
+ },
+ {
+  "layer": "7-visual/images-tools",
+  "name": "sharp",
+  "purpose_vi": "Nén, đổi cỡ ảnh cực nhanh",
+  "stars": "33K",
+  "url": "https://github.com/lovell/sharp"
+ },
+ {
+  "layer": "7-visual/images-tools",
+  "name": "Squoosh",
+  "purpose_vi": "Nén ảnh ngay trên trình duyệt",
+  "stars": "26K",
+  "url": "https://github.com/GoogleChromeLabs/squoosh"
+ },
+ {
+  "layer": "7-visual/images-tools",
+  "name": "SVGO",
+  "purpose_vi": "Làm nhẹ file SVG",
+  "stars": "23K",
+  "url": "https://github.com/svg/svgo"
+ },
+ {
+  "layer": "7-visual/images-tools",
+  "name": "Excalidraw",
+  "purpose_vi": "Vẽ sơ đồ nét tay",
+  "stars": "138K",
+  "url": "https://github.com/excalidraw/excalidraw"
+ },
+ {
+  "layer": "7-visual/images-tools",
+  "name": "tldraw",
+  "purpose_vi": "Bảng vẽ vô hạn, có SDK",
+  "stars": "52K",
+  "url": "https://github.com/tldraw/tldraw"
+ },
+ {
+  "layer": "7-visual/images-tools",
+  "name": "Penpot",
+  "purpose_vi": "Công cụ thiết kế mã nguồn mở",
+  "stars": "64K",
+  "url": "https://github.com/penpot/penpot"
+ },
+ {
+  "layer": "7-visual/images-tools",
+  "name": "Remotion",
+  "purpose_vi": "Làm video bằng React",
+  "stars": "82K",
+  "url": "https://github.com/remotion-dev/remotion"
+ },
+ {
+  "layer": "7-visual/images-tools",
+  "name": "Lottie Web",
+  "purpose_vi": "Phát hoạt hình từ After Effects",
+  "stars": "33K",
+  "url": "https://github.com/airbnb/lottie-web"
+ },
+ {
+  "layer": "7-visual/images-tools",
+  "name": "dotLottie",
+  "purpose_vi": "Trình phát Lottie nhẹ",
+  "stars": "1,0K",
+  "url": "https://github.com/LottieFiles/dotlottie-web"
+ },
+ {
+  "layer": "7-visual/images-tools",
+  "name": "DiceBear",
+  "purpose_vi": "Tạo ảnh đại diện theo tên",
+  "stars": "10K",
+  "url": "https://github.com/dicebear/dicebear"
+ },
+ {
+  "layer": "7-visual/images-tools",
+  "name": "Boring Avatars",
+  "purpose_vi": "Ảnh đại diện hình khối",
+  "stars": "6,5K",
+  "url": "https://github.com/boringdesigners/boring-avatars"
+ },
+ {
+  "layer": "7-visual/images-tools",
+  "name": "Meshy",
+  "purpose_vi": "Tạo nền gradient lưới màu",
+  "stars": "0,4K",
+  "url": "https://github.com/anup-a/meshy"
+ },
+ {
+  "layer": "8-motion",
+  "name": "Motion",
+  "purpose_vi": "Chuyển động cho web, React",
+  "stars": "37K",
+  "url": "https://github.com/motiondivision/motion"
+ },
+ {
+  "layer": "8-motion",
+  "name": "Anime.js",
+  "purpose_vi": "Chuyển động bằng JavaScript",
+  "stars": "76K",
+  "url": "https://github.com/juliangarnier/anime"
+ },
+ {
+  "layer": "8-motion",
+  "name": "Lottie",
+  "purpose_vi": "Phát file từ After Effects",
+  "stars": "33K",
+  "url": "https://github.com/airbnb/lottie-web"
+ },
+ {
+  "layer": "8-motion",
+  "name": "Scroll World",
+  "purpose_vi": "Cuộn trang thành cảnh 3D",
+  "stars": "12K",
+  "url": "https://github.com/oso95/scroll-world"
+ },
+ {
+  "layer": "8-motion",
+  "name": "Remotion Skills",
+  "purpose_vi": "Làm video bằng code",
+  "stars": "10K",
+  "url": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "layer": "8-motion",
+  "name": "AffectUI",
+  "purpose_vi": "Giao diện cho AI agent",
+  "stars": "2,4K",
+  "url": "https://github.com/flohoeller/affectui"
+ },
+ {
+  "layer": "8-motion",
+  "name": "Motion Canvas",
+  "purpose_vi": "Video giải thích",
+  "stars": "22K",
+  "url": "https://github.com/motion-canvas/motion-canvas"
+ },
+ {
+  "layer": "8-motion",
+  "name": "Manim",
+  "purpose_vi": "Hoạt hình toán học",
+  "stars": "45K",
+  "url": "https://github.com/ManimCommunity/manim"
+ },
+ {
+  "layer": "8-motion",
+  "name": "Konva",
+  "purpose_vi": "Vẽ, kéo trên canvas",
+  "stars": "16K",
+  "url": "https://github.com/konvajs/konva"
+ },
+ {
+  "layer": "8-motion",
+  "name": "Two.js",
+  "purpose_vi": "Vẽ hình 2D",
+  "stars": "9,2K",
+  "url": "https://github.com/jonobr1/two.js"
+ },
+ {
+  "layer": "8-motion",
+  "name": "Lume",
+  "purpose_vi": "HTML 3D",
+  "stars": "2,0K",
+  "url": "https://github.com/lume/lume"
+ },
+ {
+  "layer": "8-motion",
+  "name": "Shifty",
+  "purpose_vi": "Chuyển số mượt",
+  "stars": "2,0K",
+  "url": "https://github.com/jeremyckahn/shifty"
+ },
+ {
+  "layer": "8-motion",
+  "name": "TweenJS",
+  "purpose_vi": "Tween cơ bản, đã cũ",
+  "stars": "3,9K",
+  "url": "https://github.com/CreateJS/TweenJS"
+ },
+ {
+  "layer": "8-motion",
+  "name": "gifenc",
+  "purpose_vi": "Xuất file GIF",
+  "stars": "738",
+  "url": "https://github.com/mattdesl/gifenc"
+ },
+ {
+  "layer": "9-quality",
+  "name": "Lighthouse",
+  "purpose_vi": "Chấm điểm tốc độ, chuẩn web",
+  "stars": "31K",
+  "url": "https://github.com/GoogleChrome/lighthouse"
+ },
+ {
+  "layer": "9-quality",
+  "name": "axe-core",
+  "purpose_vi": "Tìm lỗi người khuyết tật dùng web",
+  "stars": "8,1K",
+  "url": "https://github.com/dequelabs/axe-core"
+ },
+ {
+  "layer": "9-quality",
+  "name": "Playwright",
+  "purpose_vi": "Mở trang thật, bấm thử, chụp ảnh",
+  "stars": "103K",
+  "url": "https://github.com/microsoft/playwright"
+ },
+ {
+  "layer": "9-quality",
+  "name": "web-vitals",
+  "purpose_vi": "Đo tốc độ người dùng thật thấy",
+  "stars": "8,7K",
+  "url": "https://github.com/GoogleChrome/web-vitals"
+ },
+ {
+  "layer": "9-quality",
+  "name": "Gitleaks",
+  "purpose_vi": "Quét lộ API key trong code",
+  "stars": "32K",
+  "url": "https://github.com/gitleaks/gitleaks"
+ },
+ {
+  "layer": "9-quality",
+  "name": "TruffleHog",
+  "purpose_vi": "Tìm và thử khóa bị lộ",
+  "stars": "30K",
+  "url": "https://github.com/trufflesecurity/trufflehog"
+ }
+]
