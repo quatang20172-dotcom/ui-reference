@@ -1,0 +1,22 @@
+{
+  "id": "marketpro",
+  "name": "MarketPro (3 home variants)",
+  "source_url": "https://ritmeda.com/marketpro/",
+  "variant_urls": {"grocery": "https://ritmeda.com/marketpro/", "electronics": "https://ritmeda.com/marketpro/index-two", "fashion": "https://ritmeda.com/marketpro/index-three"},
+  "captured": "2026-12-31",
+  "category": "ecommerce",
+  "subtypes": ["multi-vendor marketplace", "grocery", "electronics", "fashion"],
+  "vibe": ["friendly", "rounded", "card-dense", "deal-driven"],
+  "use_when": ["marketplace or supermarket with many categories and vendors", "deal/countdown-driven retail", "needs one system skinned for different verticals"],
+  "avoid_when": ["luxury/minimal brand", "few products", "editorial or SaaS"],
+  "stack_hint": "React + Tailwind v4 + shadcn/ui; Phosphor icons",
+  "confidence": {"colors": "read from source CSS variables + computed styles", "fonts": "read from source CSS (Quicksand/Exo/Outfit + Inter)", "type_scale": "copied clamp() values from source", "mobile": "captured at 375px for grocery + electronics; fashion fold only", "interaction_states": "observed on live page (fashion) + CSS (hover rules)"},
+  "screenshots": {
+    "home-one-desktop-full.jpg": "grocery, full page 1440 (scaled to 1200w)",
+    "home-one-mobile375-full.jpg": "grocery, full page 375",
+    "home-two-desktop-full.jpg": "electronics, full page",
+    "home-two-mobile375-full.jpg": "electronics, full page 375",
+    "home-three-desktop-full-print.jpg": "fashion, print capture (some images missing)",
+    "*-fold.jpg": "first viewport for each variant, desktop + 375"
+  }
+}

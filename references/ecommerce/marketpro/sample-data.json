@@ -1,0 +1,25 @@
+{
+  "_note": "Shapes from MarketPro. Swap values per industry/language; keep title ≤ 48 chars (2-line clamp), vendor ≤ 24, category ≤ 18.",
+  "store": {"name": "Your Market", "currency": "USD", "symbol": "$", "locale": "en-US", "helpline": "+(2) 871 382 023"},
+  "top_bar": {"offer": "Buy one get one free on first order", "sale_ends": "2027-01-31T23:59:00+07:00"},
+  "hero": [{"eyebrow": "Save Up To 50% Off On Your First Order", "title": "Daily Grocery Order and Get Express Delivery", "highlight": "Express", "cta": "Explore Shop", "starting_at": 60.99, "image": "https://placehold.co/600x500/E3F4FA/1C799B?text=Hero"}],
+  "categories": [
+    {"name": "Fresh Fruits", "count": "125+ Products", "image": "https://placehold.co/160x160/F3FAF2/2ABC79?text=Fruits"},
+    {"name": "Dairy & Eggs", "count": "125+ Products", "image": "https://placehold.co/160x160/F3FAF2/2ABC79?text=Dairy"},
+    {"name": "Fish & Meats", "count": "125+ Products", "image": "https://placehold.co/160x160/F3FAF2/2ABC79?text=Meat"},
+    {"name": "Snacks", "count": "125+ Products", "image": "https://placehold.co/160x160/F3FAF2/2ABC79?text=Snacks"}
+  ],
+  "promo_tiles": [{"title": "Everyday Fresh Meat", "starting_at": 60.99, "cta": "Shop Now", "tint": "#E3F4FA"}, {"title": "Daily Fresh Vegetables", "starting_at": 60.99, "cta": "Shop Now", "tint": "#F3FAF2"}],
+  "products": [
+    {"id": "sku-001", "title": "Organic Broccoli Florets 500g", "vendor": "Lucky Supermarket", "price": 14.99, "unit": "Qty", "compare_at": 28.99, "rating": 4.8, "reviews": "17k", "sold": 18, "stock": 35, "badge": "Sale 50%", "image": "https://placehold.co/400x400/FFFFFF/999999?text=Product"},
+    {"id": "sku-002", "title": "Greek Yogurt, Strawberry 4-Pack", "vendor": "Fresh Farm", "price": 6.49, "unit": "Qty", "compare_at": null, "rating": 4.6, "reviews": "2.1k", "sold": 9, "stock": 40, "badge": "New", "image": "https://placehold.co/400x400/FFFFFF/999999?text=Product"},
+    {"id": "sku-003", "title": "Whole Grain Rolled Oats 1kg", "vendor": "Daily Mill", "price": 4.99, "unit": "Qty", "compare_at": 6.99, "rating": 4.9, "reviews": "8k", "sold": 30, "stock": 35, "badge": null, "image": "https://placehold.co/400x400/FFFFFF/999999?text=Product"}
+  ],
+  "tabs": ["All", "Grocery", "Fruits", "Juices", "Vegetables", "Snacks", "Organic Foods"],
+  "deal": {"title": "Deals of the day", "eyebrow": "Medical equipment", "ends": "2027-01-15T23:59:00+07:00", "cta": "Explore Shop"},
+  "coupon": {"text": "Super discount for your first purchase", "code": "FREE25BAC", "helper": "Use discount code to get 20% discount for any item"},
+  "brands": ["Brand A", "Brand B", "Brand C", "Brand D"],
+  "services": [{"icon": "truck", "title": "Free Shipping", "text": "Free shipping all over the US"}, {"icon": "shield-check", "title": "Secure Payments", "text": "Protected checkout"}],
+  "newsletter": {"title": "Stay home & get your daily needs from our shop", "cta": "Subscribe now", "consent": "I agree that my submitted data is being collected and stored."},
+  "footer_columns": {"Information": ["Become a Vendor", "Affiliate Program", "Privacy Policy"], "Customer Support": ["Help Center", "Contact Us", "Report Abuse"], "My Account": ["My Account", "Order History", "Shopping Cart"]}
+}

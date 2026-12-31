@@ -1,5 +1,5 @@
 {
-  "version": "0.3",
+  "version": "0.4",
   "updated": "2026-12-31",
   "how_to_pick": "Match brief industry -> category, then vibe and palette. Use 1 primary + max 1 secondary. Components can be mixed across references; tokens come from the primary only.",
   "foundations": [
@@ -70,6 +70,185 @@
       },
       "use_when": "online shop with many products, promos and coupons",
       "avoid_when": "luxury brand, SaaS landing, editorial/portfolio"
+    },
+    {
+      "path": "references/ecommerce/marketpro",
+      "category": "ecommerce",
+      "typeface_body": "Inter",
+      "radius": "pill buttons, 16px cards, 24px banners",
+      "density": "very high",
+      "pages": [
+        "home"
+      ],
+      "components": {
+        "header": "references/ecommerce/marketpro/components/header.md",
+        "category-menu": "references/ecommerce/marketpro/components/category-menu.md",
+        "product-card": "references/ecommerce/marketpro/components/product-card.md",
+        "product-list-card": "references/ecommerce/marketpro/components/product-list-card.md",
+        "deal-countdown": "references/ecommerce/marketpro/components/deal-countdown.md",
+        "promo-banner": "references/ecommerce/marketpro/components/promo-banner.md",
+        "section-header-tabs": "references/ecommerce/marketpro/components/section-header-tabs.md",
+        "newsletter": "references/ecommerce/marketpro/components/newsletter.md",
+        "footer": "references/ecommerce/marketpro/components/footer.md"
+      },
+      "files": {
+        "design": "references/ecommerce/marketpro/DESIGN.md",
+        "tokens": "references/ecommerce/marketpro/tokens.css",
+        "sample_data": "references/ecommerce/marketpro/sample-data.json",
+        "sections": "references/ecommerce/marketpro/variants/grocery/sections.md",
+        "screenshots": [
+          "references/ecommerce/marketpro/screenshots/home-one-desktop-fold.jpg",
+          "references/ecommerce/marketpro/screenshots/home-one-mobile375-fold.jpg",
+          "references/ecommerce/marketpro/screenshots/home-one-desktop-full.jpg",
+          "references/ecommerce/marketpro/screenshots/home-one-mobile375-full.jpg"
+        ]
+      },
+      "avoid_when": "luxury/minimal brand, few products, editorial/SaaS",
+      "id": "marketpro-grocery",
+      "name": "MarketPro — Grocery",
+      "variant": "grocery",
+      "set_attribute": "<html data-variant=\"grocery\">",
+      "industries": [
+        "grocery",
+        "supermarket",
+        "daily needs",
+        "organic food",
+        "multi-vendor"
+      ],
+      "vibe": [
+        "friendly",
+        "fresh",
+        "rounded",
+        "deal-driven"
+      ],
+      "palette": {
+        "mode": "light",
+        "primary": "#1C799B",
+        "primary_soft": "#E3F4FA",
+        "accent_price": "#DC2626",
+        "accent_cta": "#2ABC79",
+        "ink": "#121535"
+      },
+      "typeface": "Quicksand",
+      "use_when": "supermarket/grocery/daily-needs marketplace with many categories and deals"
+    },
+    {
+      "path": "references/ecommerce/marketpro",
+      "category": "ecommerce",
+      "typeface_body": "Inter",
+      "radius": "pill buttons, 16px cards, 24px banners",
+      "density": "very high",
+      "pages": [
+        "home"
+      ],
+      "components": {
+        "header": "references/ecommerce/marketpro/components/header.md",
+        "category-menu": "references/ecommerce/marketpro/components/category-menu.md",
+        "product-card": "references/ecommerce/marketpro/components/product-card.md",
+        "product-list-card": "references/ecommerce/marketpro/components/product-list-card.md",
+        "deal-countdown": "references/ecommerce/marketpro/components/deal-countdown.md",
+        "promo-banner": "references/ecommerce/marketpro/components/promo-banner.md",
+        "section-header-tabs": "references/ecommerce/marketpro/components/section-header-tabs.md",
+        "newsletter": "references/ecommerce/marketpro/components/newsletter.md",
+        "footer": "references/ecommerce/marketpro/components/footer.md"
+      },
+      "files": {
+        "design": "references/ecommerce/marketpro/DESIGN.md",
+        "tokens": "references/ecommerce/marketpro/tokens.css",
+        "sample_data": "references/ecommerce/marketpro/sample-data.json",
+        "sections": "references/ecommerce/marketpro/variants/electronics/sections.md",
+        "screenshots": [
+          "references/ecommerce/marketpro/screenshots/home-two-desktop-fold.jpg",
+          "references/ecommerce/marketpro/screenshots/home-two-mobile375-fold.jpg",
+          "references/ecommerce/marketpro/screenshots/home-two-desktop-full.jpg",
+          "references/ecommerce/marketpro/screenshots/home-two-mobile375-full.jpg"
+        ]
+      },
+      "avoid_when": "luxury/minimal brand, few products, editorial/SaaS",
+      "id": "marketpro-electronics",
+      "name": "MarketPro — Electronics",
+      "variant": "electronics",
+      "set_attribute": "<html data-variant=\"electronics\">",
+      "industries": [
+        "electronics",
+        "gadgets",
+        "phones & laptops",
+        "tech store"
+      ],
+      "vibe": [
+        "clean",
+        "tech",
+        "rounded",
+        "promo-heavy"
+      ],
+      "palette": {
+        "mode": "light",
+        "primary": "#2454D6",
+        "primary_soft": "#E9EEFB",
+        "accent_price": "#DC2626",
+        "footer": "#1A1A1A",
+        "ink": "#121535"
+      },
+      "typeface": "Exo",
+      "use_when": "tech/gadget store with category sidebar and promo banners"
+    },
+    {
+      "path": "references/ecommerce/marketpro",
+      "category": "ecommerce",
+      "typeface_body": "Inter",
+      "radius": "pill buttons, 16px cards, 24px banners",
+      "density": "very high",
+      "pages": [
+        "home"
+      ],
+      "components": {
+        "header": "references/ecommerce/marketpro/components/header.md",
+        "category-menu": "references/ecommerce/marketpro/components/category-menu.md",
+        "product-card": "references/ecommerce/marketpro/components/product-card.md",
+        "product-list-card": "references/ecommerce/marketpro/components/product-list-card.md",
+        "deal-countdown": "references/ecommerce/marketpro/components/deal-countdown.md",
+        "promo-banner": "references/ecommerce/marketpro/components/promo-banner.md",
+        "section-header-tabs": "references/ecommerce/marketpro/components/section-header-tabs.md",
+        "newsletter": "references/ecommerce/marketpro/components/newsletter.md",
+        "footer": "references/ecommerce/marketpro/components/footer.md"
+      },
+      "files": {
+        "design": "references/ecommerce/marketpro/DESIGN.md",
+        "tokens": "references/ecommerce/marketpro/tokens.css",
+        "sample_data": "references/ecommerce/marketpro/sample-data.json",
+        "sections": "references/ecommerce/marketpro/variants/fashion/sections.md",
+        "screenshots": [
+          "references/ecommerce/marketpro/screenshots/home-three-desktop-fold.jpg",
+          "references/ecommerce/marketpro/screenshots/home-three-mobile375-fold.jpg",
+          "references/ecommerce/marketpro/screenshots/home-three-desktop-full-print.jpg"
+        ]
+      },
+      "avoid_when": "luxury/minimal brand, few products, editorial/SaaS",
+      "id": "marketpro-fashion",
+      "name": "MarketPro — Fashion",
+      "variant": "fashion",
+      "set_attribute": "<html data-variant=\"fashion\">",
+      "industries": [
+        "fashion",
+        "apparel",
+        "shoes & bags",
+        "lifestyle"
+      ],
+      "vibe": [
+        "bold",
+        "editorial-dark-hero",
+        "rounded",
+        "playful"
+      ],
+      "palette": {
+        "mode": "light with navy bands",
+        "primary": "#2454D6",
+        "hero_dark": "#131037",
+        "accent": "#FFCC53",
+        "ink": "#121535"
+      },
+      "typeface": "Outfit (+ Dancing Script accent)",
+      "use_when": "apparel store wanting a bold dark hero, marquee and lifestyle photo cards"
     }
   ]
 }

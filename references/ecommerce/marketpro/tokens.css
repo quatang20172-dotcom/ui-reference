@@ -1,0 +1,64 @@
+/* MarketPro — Tailwind v4 tokens. READ FROM REAL CSS (assets/css/main.css :root) + computed styles at 1440px, 2026-12-31.
+   One system, 3 variants: set <html data-variant="grocery|electronics|fashion">. */
+@theme {
+  /* Color (base = grocery / index) */
+  --color-main: #1C799B;          /* hsl(196 69% 36%) — buttons, top bar, links, progress */
+  --color-main-50: #E3F4FA;       /* soft fills: "Add" pill, category circles, hero bg tint */
+  --color-heading: #121535;       /* hsl(235 49% 14%) */
+  --color-body: #828282;          /* hsl(0 0% 51%) */
+  --color-muted: #999999;
+  --color-line: #E6E6E6;          /* card borders (gray-100) */
+  --color-surface: #F1F1F1;       /* bg-color-three, small buttons, progress track */
+  --color-mint: #F3FAF2;          /* bg-color-one */
+  --color-cream: #FFFBF4;         /* bg-color-two */
+  --color-neutral: #121535;       /* countdown boxes, dark panels */
+  --color-ink: #1A1A1A;           /* black-light: dark footer (electronics) */
+  --color-danger: #DC2626;        /* sale badge, sale price */
+  --color-success: #2ABC79;       /* newsletter/CTA green, stock */
+  --color-warning: #FF9F29;       /* stars, "New" badge */
+  --color-purple: #3C23B5;        /* "New" nav badge, accent tiles */
+  --color-yellow: #FFCC53;
+
+  /* Type (Google Fonts) */
+  --font-heading: "Quicksand", sans-serif;   /* grocery */
+  --font-body: "Inter", sans-serif;
+  --font-script: "Dancing Script", cursive;  /* one accent word only (fashion hero) */
+
+  /* Type scale — fluid clamps copied from source; px = value at 1440 */
+  --text-display: clamp(2.5rem, -0.0733rem + 6.3692vw, 7.5rem);
+  --text-h1: clamp(2.25rem, -0.0733rem + 6.3692vw, 4.5rem);
+  --text-h2: clamp(2rem, 0.7133rem + 2.8846vw, 3.5rem);   --text-h2--font-weight: 700; --text-h2--line-height: 1.2;  /* hero title ≈53px */
+  --text-h3: clamp(1.75rem, 0.3353rem + 2.1661vw, 3rem);
+  --text-h4: clamp(1.5rem, 0.5569rem + 1.444vw, 2.5rem);
+  --text-h5: clamp(1.25rem, 1.2rem + 0.722vw, 2.25rem);   --text-h5--font-weight: 700; --text-h5--line-height: 1.2;  /* section title ≈22px */
+  --text-h6: clamp(1.125rem, 0.769rem + 0.6813vw, 1.5rem);
+  --text-card-title: 1.125rem; --text-card-title--font-weight: 600; --text-card-title--line-height: 1.35;  /* 18px, 2-line clamp, heading font */
+  --text-body: 1rem;      --text-body--font-weight: 400; --text-body--line-height: 1.6;
+  --text-price: 1rem;     --text-price--font-weight: 600;
+  --text-meta: 0.875rem;  --text-meta--font-weight: 400;   /* 14px */
+  --text-xs: 0.75rem;     --text-xs--font-weight: 500;     /* 12px badges, rating, sold */
+  --text-btn: 1rem;       --text-btn--font-weight: 500;
+  --text-btn-sm: 0.75rem; --text-btn-sm--font-weight: 500;
+
+  /* Space & shape */
+  --container-shop: 1320px;
+  --radius-pill: 800px;   /* every button, input, tab, badge pill */
+  --radius-card: 16px;    /* product cards, list cards */
+  --radius-banner: 24px;  /* hero + promo banners */
+  --radius-md: 12px;
+  --radius-sm: 8px;       /* countdown boxes, small tiles */
+  --radius-badge: 16px 0 16px 0;  /* product badge "notched" corner */
+
+  /* Elevation */
+  --shadow-header: 0 5px 13px 0 #00000012;
+  --shadow-none: none;    /* cards are border-only */
+
+  /* Motion — source uses linear .1/.2/.3s utility transitions */
+  --duration-fast: 100ms;
+  --duration-base: 200ms;   /* card border, button fill */
+  --duration-slow: 300ms;   /* product image zoom */
+  --ease-base: linear;
+}
+[data-variant="electronics"] { --color-main: #2454D6; --color-main-50: #E9EEFB; --font-heading: "Exo", sans-serif; }
+[data-variant="fashion"]     { --color-main: #2454D6; --color-main-50: #EEF0FD; --font-heading: "Outfit", sans-serif; --color-hero-dark: #131037; }
+@media (prefers-reduced-motion: reduce) { :root { --duration-fast: 0ms; --duration-base: 0ms; --duration-slow: 0ms; } }
