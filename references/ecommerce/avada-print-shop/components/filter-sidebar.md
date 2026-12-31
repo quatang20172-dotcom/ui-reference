@@ -1,0 +1,13 @@
+# Shop listing + filter sidebar
+- Layout: breadcrumb (Home | Shop) · H1 + subtitle · 6 circle category shortcuts · H2 "All products" + toolbar · sidebar 25% sticky + grid 75%.
+- Toolbar (right): Sort dropdown pill ("Sort by Default Order"), asc/desc icon toggle, per-page dropdown ("Show 12 Products"), view switch (3 cols / 4 cols / list).
+- Sidebar sections, each an accordion (h4 + chevron toggle, open by default), separated by hairlines:
+  - Price: dual-handle range slider, readout "Price: $10 — $120", black "Filter" pill.
+  - Customer reviews: star rows with counts.
+  - Brands: checkbox rows with small logo.
+  - Color: 24px filled circle swatches with counts; selected = 2px ink ring.
+  - Material, Print area, Technique: checkbox rows with counts.
+  - Size: select dropdown "Any Size".
+- Grid: 4 cols, 12 per page, one slot may be a promo card. Pagination: numbered, current = filled ink square, "Next ›".
+- Improve on source (recommended): show "Showing 1–12 of 48" and a removable selected-filter chip row above the grid.
+- Mobile: sidebar becomes a "Filters" button opening a left drawer with an "Apply" sticky footer; toolbar collapses to Sort + Filters.

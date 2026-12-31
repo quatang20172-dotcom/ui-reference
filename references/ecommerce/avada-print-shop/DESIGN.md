@@ -1,57 +1,60 @@
-# Avada Print Shop — DESIGN.md
-Source: https://classic.avada.com/print-shop/ · captured 2026-12-31 · desktop 1440px
+# Avada Print Shop — bright, flat, promo-first retail storefront
+Source: https://classic.avada.com/print-shop/ · captured 2026-12-31 · tokens in `tokens.css`, layout in `sections.md`, blocks in `components/`, content in `sample-data.json`.
 
-## 1. Visual theme
-Bright, flat, conversion-first retail storefront. White page, black utility bars, one loud royal-blue hero, and two accents doing all the selling: **orange-red for price/urgency**, **yellow for "add"**. Product cards are square, shadowless and separated by hairlines, so the photos carry the page. Feels like a cleaner Amazon/Temu.
+## How to use this system
+1. Read this file top to bottom, then load `tokens.css` as the Tailwind theme.
+2. Build the page from `sections.md`, composing blocks from `components/` (they can be mixed with other references' blocks).
+3. Compare your render with `screenshots/` at 1440 px and check the mobile rules in §Page shell; fix, re-shoot.
 
-## 2. Color tokens
-| Token | Hex | Use |
-|---|---|---|
-| bg | #FFFFFF | page |
-| surface | #F6F6F6 | image tiles, trust strip, FAQ/spotlight panels, hover |
-| ink | #0F0F0F | promo bar, footer, headings (#161616) |
-| text-muted | #6E6E6E | body, subtitles |
-| text-faint | #A8A8A8 | strikethrough price, empty stars |
-| line | #EAEAEA | card hairlines, dividers |
-| hero | #3A64DC | hero panel only |
-| hero-ink | #1A295A | coupon pill on hero |
-| sale | #D9481F | sale price, % off badge, line icons, FAQ carets |
-| promo | #EF5F1C | promo banners, duotone category tiles |
-| add | #F8DC19 | quick-add circle, Add to cart pill, marquee band (black text) |
-| badge-bg / badge-ink | #B4E2B7 / #1F7A2E | "Bestseller" label |
+## Priority order
+1. Customer brief and real content → 2. Reject list (repo `foundations/02` + §Reject list below) → 3. This file → 4. `sections.md` → 5. Library defaults.
 
-Rule: at most one saturated panel per screen. Yellow only on add-to-cart actions; orange-red only on price/discount/urgency.
+## Global rules
+1. One saturated panel per screen (hero blue OR promo orange, never both side by side).
+2. Yellow `add` is ONLY for adding to cart (quick-add circle, Add to cart pill, marquee). ✗ yellow "Subscribe" ✓ black pill.
+3. Orange-red `sale` is ONLY for price, discount and urgency. ✗ orange section titles.
+4. Every button and input is a pill. Product cards and image tiles stay square (radius 2px).
+5. Cards are flat: 1px `line` hairlines, no shadow. Shadow only on floating things.
+6. Product photos sit on `surface` #F6F6F6 with a fixed 1:1 aspect box (no layout jump).
+7. The whole product card is clickable; Quick add and View details are separate targets on top.
+8. Section header = H2 + one-line subtitle on the left, outline pill CTA with › on the right.
+9. Button labels say the action: "Add to cart", "Go to Cart", "Continue shopping" — never "OK" / "Submit".
+10. Badges only for real states: Bestseller, % Off, Sale!, New. Max one badge per card.
 
-## 3. Typography
-One geometric sans for everything (looks like Google Sans; use `"Google Sans", "Manrope", "Inter", sans-serif` — inferred).
-- H1 hero: 56px / 1.05 / 700, tight tracking
-- H2 section: 30px / 1.2 / 700, near-black
-- H3 card title: 17px / 1.35 / 500
-- Body: 15–16px / 1.6 / 400, muted grey
-- Eyebrow: 12px / 600 / uppercase / +0.08em
-- Price: 16px / 700; sale price in `sale`, original struck in `text-faint`
+## Page shell
+- Top bar 34px black → header (logo · pill search with category select · Deliver to · Account · Cart+count) → nav row with mega menus → content in 1400px container → black footer.
+- Breakpoints: 1440 desktop (grid 4–5 cols) · 1024 (3 cols) · 768 (2 cols, nav collapses to drawer) · 375 (2-col products, categories as horizontal scroll, search full width under logo, sticky bottom Add to cart on product page). *Mobile layout inferred — not captured from the live site.*
+- No horizontal overflow at 320px.
 
-## 4. Components
-- **Buttons:** all pills (`rounded-full`). Secondary = 1px `line` outline, ink text, trailing `›`. Primary add = solid `add` yellow, black text. Coupon = dark pill.
-- **Quick-add:** 40px yellow circle with `+`, bottom-right of image tile.
-- **Product card:** square image on `surface`, hover swaps to 2nd photo; badge → title → stars → color/size meta rows → price row (+ `% Off` chip in `sale`, white text) → outline "View details" pill. Radius 0–4px, no shadow, 1px hairline grid.
-- **Category:** 120px circle thumbs with label below; hover = `surface` rounded box.
-- **Panels:** FAQ / spotlight / "inspiration" containers use radius 12–16px.
-- **Header:** logo · big pill search with category select prefix · Deliver to · Account · Cart with red count badge; 2nd row menu with icon links for offers.
+## When to ask
+- Brief has no real products or photos → ask, or use `sample-data.json` with clean placeholders and say so.
+- Customer has brand colors → replace hero/sale/add values, keep the roles.
 
-## 5. Layout
-- Container 1400px, page gutter ~260px at 1920 / 24px mobile; section padding ~64–80px vertical.
-- Section header pattern: H2 + one-line subtitle left, outline pill CTA right.
-- Grids: categories 6-up, products 4-up (bestsellers) or 5-up (catalogue), blog 3-up, steps 4-up. Mobile: products 2-up, categories horizontal scroll.
+## Reject list (most common drift when agents copy this style)
+1. Dark text on the orange `promo` banner or on photos → text on `promo`/`hero` is white; on photos add a 40% ink scrim.
+2. Marquee/ticker text clipped or wrapping inside its band → single line, `white-space: nowrap`, duplicate the track for a seamless loop, band height fixed 40px.
+3. Yellow used for non-cart actions, or yellow with white text (fails contrast) → ink text only.
+4. Rounded, shadowed product cards ("SaaS cards") → square, flat, hairline.
+5. Price row breaking onto 3 lines on mobile → sale price + struck price on one line, % Off pill wraps below.
 
-## 6. Depth & motion
-Flat. Shadows only on floating things (overlap card, quick-add, chat). Hover = image swap + surface tint. Marquee band scrolls slowly.
+## Foundations
+- Color, type scale, radius, shadow, motion: see `tokens.css` (roles in comments).
+- Typography: one sans for all; H1 56/700, H2 30/700, card title 17/500, body 16/400 muted, meta 14/400, eyebrow 12/600 uppercase +0.08em, badge 11/600.
+- Iconography: **Lucide** (stroke 1.75, 20px in UI, 24px in trust strip/steps), always with a text label; line icons tinted `sale`. No emoji. Brand logos (payments, socials) from Simple Icons.
+- Imagery: product shots on #F6F6F6 seamless background, lifestyle photos for hero/banners. Release-safe sources: Unsplash / Pexels (free license, credit optional), or clean placeholders `https://placehold.co/800x800/F6F6F6/A8A8A8?text=Product`. Never ship the Avada demo photos or the "avadaprint" logo.
+- Motion: hover 160ms (pill inverts to solid ink with white text; nav gets black underline); mega menu 200ms fade + 8px slide-down on hover, closes on pointer leave or Esc; drawer slides from right 280ms `ease-out` with ink 40% scrim; modal fades + scales 0.96→1 in 200ms; top-bar ticker swaps message every ~5s with a soft fade; marquee loops slowly (~40s). All off under `prefers-reduced-motion`.
 
-## 7. Do / Don't
-- DO lead with a promo bar + trust strip (shipping, refunds, count, % off).
-- DO keep cards shadowless with hairlines; let photos on #F6F6F6 sell.
-- DON'T add gradients, glassmorphism or purple; DON'T use yellow for anything but adding to cart.
-- DON'T round product cards; DO round panels and every button.
+## Components
+See `components/`: `header-nav.md`, `product-card.md`, `quick-add-drawer.md`, `filter-sidebar.md`, `product-page.md`, `cart.md`, `footer.md`.
 
-## 8. Agent prompt guide
-"Build a storefront in the Avada Print Shop style: black promo bar, pill search header, one royal-blue hero with coupon pill and trust strip, circle categories, 4-up flat hairline product grid with yellow + quick-add and orange-red sale prices, FAQ accordion, black footer."
+## Interaction states (live site)
+- Nav hover → black underline; Products/Pages open full-width mega menus on hover.
+- Quick add "+" → right off-canvas drawer (~360px): badge, title, rating, image carousel 1/4, price, qty stepper, yellow Add to cart, outline Details; × top-left.
+- Add to cart → centered modal (~520px) "Product has been added to your cart" + 3 upsell cards + "Go to Cart" (outline) / "Continue shopping" (black). Header badge increments.
+- Cart icon → full cart page (no drawer in demo).
+- Track Order → centered modal. Choose Location → account login.
+- View details pill → hover inverts to black. Swatches → ring on hover/selected; product swatch swaps gallery image.
+- Product card hover: no lift, no shadow.
+
+## Blocks
+19 home sections in `sections.md`; shop listing and product page in `components/`.

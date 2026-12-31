@@ -1,7 +1,0 @@
-{
-  "foundations": ["foundations/01-cau-truc-9-tang.md","foundations/02-chong-ai-slop.md","foundations/03-tu-vung.md","foundations/04-bo-cuc-va-trang.md","foundations/05-quy-trinh.md","foundations/06-design-md-template.md"],
-  "libraries": "libraries/links.json",
-  "references": [
-    {"id":"avada-print-shop","path":"references/ecommerce/avada-print-shop","category":"ecommerce","vibe":["bright","retail-dense","flat","promo-heavy"],"use_when":"shop nhiều sản phẩm, khuyến mãi, print-on-demand, SME retail"}
-  ]
-}

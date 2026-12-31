@@ -1,0 +1,37 @@
+{
+  "_note": "Structure from the Avada Print Shop demo. Replace values to change industry/language; keep field names and lengths roughly similar to avoid layout breaks (title ≤ 48 chars, subtitle ≤ 90).",
+  "store": {"name": "Your Store", "currency": "USD", "currency_symbol": "$", "locale": "en-US", "free_shipping_threshold": 50},
+  "announcements": ["Sign up & get 15% off — Use code: PRINT15", "FREE shipping on your first order"],
+  "hero": {"title": "Special Offers", "subtitle": "Up to 70% off", "coupon": "USHFAK", "trust": "Trusted by 8M+ sellers", "rating": 4.87, "image": "https://placehold.co/1200x700/3A64DC/FFFFFF?text=Hero"},
+  "trust_strip": [
+    {"icon": "package", "bold": "Free shipping", "rest": "on Choice orders"},
+    {"icon": "truck", "bold": "Fast delivery", "rest": "with easy refunds"},
+    {"icon": "shirt", "bold": "1000+ Products", "rest": "available"},
+    {"icon": "badge-percent", "bold": "Up to 50% off", "rest": "sitewide"}
+  ],
+  "categories": [
+    {"id": "accessories", "name": "Accessories", "image": "https://placehold.co/240x240/F6F6F6/A8A8A8?text=Accessories"},
+    {"id": "home-living", "name": "Home & Living", "image": "https://placehold.co/240x240/F6F6F6/A8A8A8?text=Home"},
+    {"id": "kids", "name": "Kids' Clothing", "image": "https://placehold.co/240x240/F6F6F6/A8A8A8?text=Kids"},
+    {"id": "men", "name": "Men's Clothing", "image": "https://placehold.co/240x240/F6F6F6/A8A8A8?text=Men"},
+    {"id": "women", "name": "Women's Clothing", "image": "https://placehold.co/240x240/F6F6F6/A8A8A8?text=Women"},
+    {"id": "phone-cases", "name": "Phone Cases", "image": "https://placehold.co/240x240/F6F6F6/A8A8A8?text=Cases"}
+  ],
+  "labels": ["Coming Soon", "Eco-Friendly", "Embroidery", "Gift Ideas", "Limited Edition", "On Sale"],
+  "brands": [{"name": "Ararat", "rating": 5}, {"name": "Geneva", "rating": 4}, {"name": "Italic", "rating": 5}],
+  "products": [
+    {"id": "p1", "title": "Apex Performance Windbreaker Limited Edition", "category": "men", "brand": "Ararat", "badge": "Bestseller", "price": 79.00, "compare_at": 95.00, "rating": 0, "reviews": 0, "colors": ["Black", "Navy", "Red", "White"], "sizes": ["M", "L", "XL"], "material": "Poly-Cotton Blend", "stock": 25, "images": ["https://placehold.co/800x800/F6F6F6/A8A8A8?text=Product"]},
+    {"id": "p2", "title": "Luxe Pro Canvas Slip-ons", "category": "women", "brand": "Italic", "badge": "Bestseller", "price": 68.00, "compare_at": null, "rating": 0, "reviews": 0, "colors": ["Black", "White"], "sizes": ["7", "8", "9"], "images": ["https://placehold.co/800x800/F6F6F6/A8A8A8?text=Product"]},
+    {"id": "p3", "title": "Geneva – Geometric Horizon Throw Pillow", "category": "home-living", "brand": "Geneva", "badge": null, "price": 38.00, "compare_at": 58.00, "rating": 0, "reviews": 0, "colors": ["Black", "Grey", "Navy", "White"], "sizes": [], "images": ["https://placehold.co/800x800/F6F6F6/A8A8A8?text=Product"]}
+  ],
+  "coupons": [
+    {"code": "PRINT15", "type": "percent", "value": 15, "condition": "first order, newsletter signup"},
+    {"code": "PRINT20", "type": "percent", "value": 20, "condition": "Eco-Friendly collection"},
+    {"code": "USHFAK", "type": "percent", "value": 70, "condition": "Special Offers, max"}
+  ],
+  "faq": [
+    {"q": "How can I track my order?", "a": "Use Track Order in the top bar with your order number and email."},
+    {"q": "What's your return and refund policy?", "a": "30-day easy returns on unused items."}
+  ],
+  "marquee": ["30-Day Easy Returns", "Trusted by 9M+ Customers", "Eco-Friendly Packaging", "190+ Countries Shipped", "Free Shipping on $50"]
+}

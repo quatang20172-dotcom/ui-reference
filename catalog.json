@@ -1,0 +1,75 @@
+{
+  "version": "0.3",
+  "updated": "2026-12-31",
+  "how_to_pick": "Match brief industry -> category, then vibe and palette. Use 1 primary + max 1 secondary. Components can be mixed across references; tokens come from the primary only.",
+  "foundations": [
+    "foundations/01-cau-truc-9-tang.md",
+    "foundations/02-chong-ai-slop.md",
+    "foundations/03-tu-vung.md",
+    "foundations/04-bo-cuc-va-trang.md",
+    "foundations/05-quy-trinh.md",
+    "foundations/06-design-md-template.md",
+    "foundations/07-checklist.md"
+  ],
+  "libraries": "libraries/links.json",
+  "references": [
+    {
+      "id": "avada-print-shop",
+      "name": "Avada Print Shop",
+      "path": "references/ecommerce/avada-print-shop",
+      "category": "ecommerce",
+      "industries": [
+        "print-on-demand",
+        "fashion & merch",
+        "gifts",
+        "SME retail",
+        "marketplace storefront"
+      ],
+      "vibe": [
+        "bright",
+        "flat",
+        "retail-dense",
+        "promo-heavy"
+      ],
+      "palette": {
+        "mode": "light",
+        "primary": "#3A64DC",
+        "accent_action": "#F8DC19",
+        "accent_price": "#D9481F",
+        "neutral_bg": "#FFFFFF",
+        "surface": "#F6F6F6",
+        "ink": "#0F0F0F"
+      },
+      "typeface": "geometric sans (Google Sans-like, inferred)",
+      "radius": "square cards, pill buttons",
+      "density": "high",
+      "pages": [
+        "home",
+        "shop listing",
+        "product",
+        "cart"
+      ],
+      "components": {
+        "header-nav": "references/ecommerce/avada-print-shop/components/header-nav.md",
+        "product-card": "references/ecommerce/avada-print-shop/components/product-card.md",
+        "quick-add-drawer": "references/ecommerce/avada-print-shop/components/quick-add-drawer.md",
+        "filter-sidebar": "references/ecommerce/avada-print-shop/components/filter-sidebar.md",
+        "product-page": "references/ecommerce/avada-print-shop/components/product-page.md",
+        "cart": "references/ecommerce/avada-print-shop/components/cart.md",
+        "footer": "references/ecommerce/avada-print-shop/components/footer.md"
+      },
+      "files": {
+        "design": "references/ecommerce/avada-print-shop/DESIGN.md",
+        "tokens": "references/ecommerce/avada-print-shop/tokens.css",
+        "sections": "references/ecommerce/avada-print-shop/sections.md",
+        "sample_data": "references/ecommerce/avada-print-shop/sample-data.json",
+        "screenshots": [
+          "references/ecommerce/avada-print-shop/screenshots/desktop-fold.png",
+          "references/ecommerce/avada-print-shop/screenshots/desktop-full-print.jpg"
+        ]
+      },
+      "use_when": "online shop with many products, promos and coupons",
+      "avoid_when": "luxury brand, SaaS landing, editorial/portfolio"
+    }
+  ]
+}
